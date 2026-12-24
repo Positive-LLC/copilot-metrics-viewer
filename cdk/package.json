@@ -7,7 +7,7 @@
   },
   "dependencies": {
     "aws-cdk": "2.173.4",
-    "aws-cdk-lib": "2.173.4",
+    "aws-cdk-lib": "2.279.0",
     "constructs": "10.0.0",
     "@aws-cdk/aws-apprunner-alpha": "^2.173.4-alpha.0"
   },
